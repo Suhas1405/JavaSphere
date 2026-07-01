@@ -1,0 +1,352 @@
+{% extends 'base.html' %}
+
+{% block title %}OOP Concepts - JavaSphere{% endblock %}
+
+{% block content %}
+<!-- Hero -->
+<section class="hero" style="padding: 4rem 0 2rem;">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Object-Oriented Programming</h1>
+            <p class="hero-subtitle">
+                Master classes, inheritance, polymorphism, and encapsulation - the pillars of OOP in Java
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Main Content -->
+<section class="section">
+    <div class="container container-narrow">
+        <!-- Overview -->
+        <div class="card mb-xl">
+            <h2>OOP: The Foundation of Java</h2>
+            <p>
+                Object-Oriented Programming (OOP) is a paradigm that structures code around objects and classes. 
+                Java is fundamentally an object-oriented language, and mastering OOP is essential for becoming a proficient Java developer.
+            </p>
+        </div>
+
+        <!-- The Four Pillars -->
+        <div class="mb-xl">
+            <h2 style="text-align: center; margin-bottom: 2rem;">The Four Pillars of OOP</h2>
+            
+            <div class="grid-2">
+                <div class="card" style="border-left: 4px solid var(--primary-blue);">
+                    <h3 style="color: var(--primary-blue); margin-bottom: 1rem;">Encapsulation</h3>
+                    <p>
+                        Bundling data and methods into a single unit (class) and hiding internal details from the outside world.
+                    </p>
+                    <h5 style="color: var(--gray-700); margin-top: 1rem;">Key Concepts:</h5>
+                    <ul style="margin-left: 1.5rem; font-size: 0.875rem;">
+                        <li>Data hiding</li>
+                        <li>Getters and setters</li>
+                        <li>Access modifiers (private, public, protected)</li>
+                        <li>Maintaining object integrity</li>
+                    </ul>
+                </div>
+
+                <div class="card" style="border-left: 4px solid var(--primary-purple);">
+                    <h3 style="color: var(--primary-purple); margin-bottom: 1rem;">Inheritance</h3>
+                    <p>
+                        Mechanism where a class acquires properties and methods from another class, promoting code reusability.
+                    </p>
+                    <h5 style="color: var(--gray-700); margin-top: 1rem;">Key Concepts:</h5>
+                    <ul style="margin-left: 1.5rem; font-size: 0.875rem;">
+                        <li>Parent and child classes</li>
+                        <li>Single and multi-level inheritance</li>
+                        <li>super keyword</li>
+                        <li>Method overriding</li>
+                    </ul>
+                </div>
+
+                <div class="card" style="border-left: 4px solid var(--accent-cyan);">
+                    <h3 style="color: var(--accent-cyan); margin-bottom: 1rem;">Polymorphism</h3>
+                    <p>
+                        Ability of objects to take multiple forms or the ability of a method to behave differently based on context.
+                    </p>
+                    <h5 style="color: var(--gray-700); margin-top: 1rem;">Key Concepts:</h5>
+                    <ul style="margin-left: 1.5rem; font-size: 0.875rem;">
+                        <li>Method overloading</li>
+                        <li>Method overriding</li>
+                        <li>Runtime and compile-time polymorphism</li>
+                        <li>Dynamic method dispatch</li>
+                    </ul>
+                </div>
+
+                <div class="card" style="border-left: 4px solid var(--accent-emerald);">
+                    <h3 style="color: var(--accent-emerald); margin-bottom: 1rem;">Abstraction</h3>
+                    <p>
+                        Process of hiding complex implementation details and showing only the essential features of an object.
+                    </p>
+                    <h5 style="color: var(--gray-700); margin-top: 1rem;">Key Concepts:</h5>
+                    <ul style="margin-left: 1.5rem; font-size: 0.875rem;">
+                        <li>Abstract classes</li>
+                        <li>Interfaces</li>
+                        <li>Abstract methods</li>
+                        <li>Contract definition</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Classes and Objects -->
+        <div class="card mb-xl">
+            <h2>Classes and Objects</h2>
+            <p>
+                A class is a blueprint for creating objects. An object is an instance of a class.
+            </p>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Class Declaration</h4>
+            <div class="code-block">
+                <code>
+public class Person {
+    // Variables (attributes)
+    private String name;
+    private int age;
+    
+    // Constructor
+    public Person(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+    
+    // Methods
+    public void display() {
+        System.out.println("Name: " + name + ", Age: " + age);
+    }
+    
+    // Getters
+    public String getName() {
+        return name;
+    }
+    
+    // Setters
+    public void setName(String name) {
+        this.name = name;
+    }
+}
+
+// Creating an object
+Person person = new Person("Alice", 25);
+person.display();
+                </code>
+            </div>
+        </div>
+
+        <!-- Inheritance Example -->
+        <div class="card mb-xl">
+            <h2>Inheritance: Extending Classes</h2>
+            <p>
+                Inheritance allows a class to inherit properties and methods from another class.
+            </p>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Inheritance Example</h4>
+            <div class="code-block">
+                <code>
+// Parent class
+public class Animal {
+    public void eat() {
+        System.out.println("Animal eats food");
+    }
+}
+
+// Child class
+public class Dog extends Animal {
+    public void bark() {
+        System.out.println("Dog barks");
+    }
+}
+
+// Usage
+Dog dog = new Dog();
+dog.eat();   // Inherited from Animal
+dog.bark();  // Dog's own method
+                </code>
+            </div>
+        </div>
+
+        <!-- Polymorphism Example -->
+        <div class="card mb-xl">
+            <h2>Polymorphism: Multiple Forms</h2>
+            <p>
+                Polymorphism allows the same method to behave differently in different contexts.
+            </p>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Method Overloading</h4>
+            <div class="code-block">
+                <code>
+public class Calculator {
+    // Method overloading - same name, different parameters
+    public int add(int a, int b) {
+        return a + b;
+    }
+    
+    public double add(double a, double b) {
+        return a + b;
+    }
+    
+    public int add(int a, int b, int c) {
+        return a + b + c;
+    }
+}
+
+Calculator calc = new Calculator();
+System.out.println(calc.add(5, 10));           // 15
+System.out.println(calc.add(5.5, 10.5));       // 16.0
+System.out.println(calc.add(5, 10, 15));       // 30
+                </code>
+            </div>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Method Overriding</h4>
+            <div class="code-block">
+                <code>
+public class Animal {
+    public void sound() {
+        System.out.println("Animal makes a sound");
+    }
+}
+
+public class Dog extends Animal {
+    @Override
+    public void sound() {
+        System.out.println("Dog barks");
+    }
+}
+
+public class Cat extends Animal {
+    @Override
+    public void sound() {
+        System.out.println("Cat meows");
+    }
+}
+
+// Polymorphic behavior
+Animal dog = new Dog();
+Animal cat = new Cat();
+dog.sound();  // Output: Dog barks
+cat.sound();  // Output: Cat meows
+                </code>
+            </div>
+        </div>
+
+        <!-- Abstraction -->
+        <div class="card mb-xl">
+            <h2>Abstraction: Hiding Complexity</h2>
+            <p>
+                Abstraction is achieved through abstract classes and interfaces.
+            </p>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Abstract Class</h4>
+            <div class="code-block">
+                <code>
+public abstract class Shape {
+    // Abstract method - no implementation
+    public abstract void draw();
+    
+    // Concrete method
+    public void description() {
+        System.out.println("This is a shape");
+    }
+}
+
+public class Circle extends Shape {
+    @Override
+    public void draw() {
+        System.out.println("Drawing Circle");
+    }
+}
+
+// Cannot instantiate abstract class directly
+// Shape shape = new Shape();  // Error
+// But can use subclass
+Shape circle = new Circle();
+circle.draw();  // Output: Drawing Circle
+                </code>
+            </div>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Interface</h4>
+            <div class="code-block">
+                <code>
+public interface Animal {
+    void eat();
+    void sleep();
+}
+
+public class Dog implements Animal {
+    @Override
+    public void eat() {
+        System.out.println("Dog eats");
+    }
+    
+    @Override
+    public void sleep() {
+        System.out.println("Dog sleeps");
+    }
+}
+                </code>
+            </div>
+        </div>
+
+        <!-- Key Concepts -->
+        <div class="card mb-xl">
+            <h2>Important OOP Concepts</h2>
+            
+            <div class="grid-2" style="margin-top: 2rem;">
+                <div style="padding: 1rem; background: var(--gray-100); border-radius: 0.5rem;">
+                    <h5 style="color: var(--primary-blue); margin-bottom: 0.5rem;">Constructors</h5>
+                    <p style="font-size: 0.875rem;">Special methods that initialize objects. Called automatically when object is created.</p>
+                </div>
+
+                <div style="padding: 1rem; background: var(--gray-100); border-radius: 0.5rem;">
+                    <h5 style="color: var(--primary-blue); margin-bottom: 0.5rem;">this Keyword</h5>
+                    <p style="font-size: 0.875rem;">Refers to the current object. Used to access instance variables and call other methods.</p>
+                </div>
+
+                <div style="padding: 1rem; background: var(--gray-100); border-radius: 0.5rem;">
+                    <h5 style="color: var(--primary-blue); margin-bottom: 0.5rem;">super Keyword</h5>
+                    <p style="font-size: 0.875rem;">Refers to the parent class. Used to call parent class methods and constructors.</p>
+                </div>
+
+                <div style="padding: 1rem; background: var(--gray-100); border-radius: 0.5rem;">
+                    <h5 style="color: var(--primary-blue); margin-bottom: 0.5rem;">static Keyword</h5>
+                    <p style="font-size: 0.875rem;">Makes variables and methods belong to class, not instances. Shared by all objects.</p>
+                </div>
+
+                <div style="padding: 1rem; background: var(--gray-100); border-radius: 0.5rem;">
+                    <h5 style="color: var(--primary-blue); margin-bottom: 0.5rem;">final Keyword</h5>
+                    <p style="font-size: 0.875rem;">Prevents modification. Used for constants, preventing inheritance, and method overriding.</p>
+                </div>
+
+                <div style="padding: 1rem; background: var(--gray-100); border-radius: 0.5rem;">
+                    <h5 style="color: var(--primary-blue); margin-bottom: 0.5rem;">Access Modifiers</h5>
+                    <p style="font-size: 0.875rem;">Control visibility: public (everywhere), protected (package + subclass), private (class only).</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Design Patterns -->
+        <div class="card mb-xl" style="background: var(--gradient-subtle);">
+            <h2 style="color: var(--primary-blue);">Design Principles</h2>
+            
+            <h5 style="color: var(--primary-blue); margin-top: 1rem; margin-bottom: 0.5rem;">SOLID Principles</h5>
+            <ul style="margin-left: 1.5rem; font-size: 0.95rem;">
+                <li><strong>S:</strong> Single Responsibility - A class should have one reason to change</li>
+                <li><strong>O:</strong> Open/Closed - Open for extension, closed for modification</li>
+                <li><strong>L:</strong> Liskov Substitution - Subtypes should be substitutable for their base types</li>
+                <li><strong>I:</strong> Interface Segregation - Clients should depend on specific interfaces, not general ones</li>
+                <li><strong>D:</strong> Dependency Inversion - Depend on abstractions, not concrete implementations</li>
+            </ul>
+        </div>
+
+        <!-- CTA -->
+        <div style="text-align: center; padding: 2rem; background: var(--gradient-primary); color: white; border-radius: 1rem;">
+            <h3 style="color: white; margin-bottom: 1rem;">Explore Advanced Java Concepts</h3>
+            <p style="color: rgba(255, 255, 255, 0.9); margin-bottom: 1.5rem;">
+                Master multithreading, exception handling, and more advanced topics.
+            </p>
+            <a href="/advanced-java" class="btn btn-secondary btn-lg">Learn Advanced Topics</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

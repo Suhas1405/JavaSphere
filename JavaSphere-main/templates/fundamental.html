@@ -1,0 +1,358 @@
+{% extends 'base.html' %}
+
+{% block title %}Java Fundamentals - JavaSphere{% endblock %}
+
+{% block content %}
+<!-- Hero -->
+<section class="hero" style="padding: 4rem 0 2rem;">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Java Fundamentals</h1>
+            <p class="hero-subtitle">
+                Master the core building blocks of Java programming: variables, data types, loops, arrays, and methods
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Main Content -->
+<section class="section">
+    <div class="container container-narrow">
+        <!-- Overview -->
+        <div class="card mb-xl">
+            <h2>Core Concepts You'll Master</h2>
+            <p>
+                Java Fundamentals form the foundation of your Java programming journey. These basic concepts are essential 
+                to understanding everything else in Java. Let's explore each one in detail.
+            </p>
+        </div>
+
+        <!-- Variables -->
+        <div class="card mb-xl">
+            <h2>Variables: Storing Data</h2>
+            <p>
+                A variable is a named location in memory that stores a value. Every variable has a type, a name, and a scope.
+            </p>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Variable Declaration</h4>
+            <div class="code-block">
+                <span class="code-block-label">Java Variable Syntax</span>
+                <code>
+dataType variableName = value;
+
+// Examples
+int age = 25;
+String name = "Alice";
+double salary = 45000.50;
+boolean isActive = true;
+                </code>
+            </div>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Variable Scope</h4>
+            <ul style="margin-left: 1.5rem;">
+                <li><strong>Local Variables:</strong> Declared inside methods, accessible only within that method</li>
+                <li><strong>Instance Variables:</strong> Declared inside class but outside methods, belong to object</li>
+                <li><strong>Static Variables:</strong> Declared with static keyword, shared by all objects of class</li>
+            </ul>
+        </div>
+
+        <!-- Data Types -->
+        <div class="card mb-xl">
+            <h2>Data Types: Defining Values</h2>
+            <p>
+                Java is a statically typed language. Every variable must have a data type that determines what kind of 
+                value it can store and how much memory it uses.
+            </p>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Primitive Data Types</h4>
+            <table style="width: 100%; border-collapse: collapse; margin-top: 1rem;">
+                <thead>
+                    <tr style="background: var(--gray-100);">
+                        <th style="padding: 1rem; text-align: left;">Type</th>
+                        <th style="padding: 1rem; text-align: left;">Size</th>
+                        <th style="padding: 1rem; text-align: left;">Range</th>
+                        <th style="padding: 1rem; text-align: left;">Example</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="border: 1px solid var(--gray-300);">
+                        <td style="padding: 1rem;"><code>byte</code></td>
+                        <td style="padding: 1rem;">1 byte</td>
+                        <td style="padding: 1rem;">-128 to 127</td>
+                        <td style="padding: 1rem;"><code>byte b = 100;</code></td>
+                    </tr>
+                    <tr style="border: 1px solid var(--gray-300); background: var(--gray-100);">
+                        <td style="padding: 1rem;"><code>short</code></td>
+                        <td style="padding: 1rem;">2 bytes</td>
+                        <td style="padding: 1rem;">-32,768 to 32,767</td>
+                        <td style="padding: 1rem;"><code>short s = 1000;</code></td>
+                    </tr>
+                    <tr style="border: 1px solid var(--gray-300);">
+                        <td style="padding: 1rem;"><code>int</code></td>
+                        <td style="padding: 1rem;">4 bytes</td>
+                        <td style="padding: 1rem;">-2^31 to 2^31-1</td>
+                        <td style="padding: 1rem;"><code>int age = 25;</code></td>
+                    </tr>
+                    <tr style="border: 1px solid var(--gray-300); background: var(--gray-100);">
+                        <td style="padding: 1rem;"><code>long</code></td>
+                        <td style="padding: 1rem;">8 bytes</td>
+                        <td style="padding: 1rem;">-2^63 to 2^63-1</td>
+                        <td style="padding: 1rem;"><code>long id = 123456L;</code></td>
+                    </tr>
+                    <tr style="border: 1px solid var(--gray-300);">
+                        <td style="padding: 1rem;"><code>float</code></td>
+                        <td style="padding: 1rem;">4 bytes</td>
+                        <td style="padding: 1rem;">±3.4 × 10^38</td>
+                        <td style="padding: 1rem;"><code>float pi = 3.14f;</code></td>
+                    </tr>
+                    <tr style="border: 1px solid var(--gray-300); background: var(--gray-100);">
+                        <td style="padding: 1rem;"><code>double</code></td>
+                        <td style="padding: 1rem;">8 bytes</td>
+                        <td style="padding: 1rem;">±1.7 × 10^308</td>
+                        <td style="padding: 1rem;"><code>double d = 3.14159;</code></td>
+                    </tr>
+                    <tr style="border: 1px solid var(--gray-300);">
+                        <td style="padding: 1rem;"><code>char</code></td>
+                        <td style="padding: 1rem;">2 bytes</td>
+                        <td style="padding: 1rem;">0 to 65,535</td>
+                        <td style="padding: 1rem;"><code>char c = 'A';</code></td>
+                    </tr>
+                    <tr style="border: 1px solid var(--gray-300); background: var(--gray-100);">
+                        <td style="padding: 1rem;"><code>boolean</code></td>
+                        <td style="padding: 1rem;">1 byte</td>
+                        <td style="padding: 1rem;">true/false</td>
+                        <td style="padding: 1rem;"><code>boolean flag = true;</code></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Reference Data Types</h4>
+            <ul style="margin-left: 1.5rem;">
+                <li><strong>String:</strong> <code>String name = "Java";</code></li>
+                <li><strong>Arrays:</strong> <code>int[] numbers = {1, 2, 3};</code></li>
+                <li><strong>Objects:</strong> <code>Person person = new Person();</code></li>
+            </ul>
+        </div>
+
+        <!-- Loops -->
+        <div class="card mb-xl">
+            <h2>Loops: Repeating Code</h2>
+            <p>
+                Loops allow you to execute a block of code multiple times. Java supports several types of loops.
+            </p>
+
+            <div class="grid-2" style="margin-top: 2rem;">
+                <div>
+                    <h4 style="color: var(--primary-blue); margin-bottom: 1rem;">for Loop</h4>
+                    <p>Execute code a fixed number of times.</p>
+                    <div class="code-block">
+                        <code>
+for (int i = 0; i < 5; i++) {
+    System.out.println(i);
+}
+                        </code>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 style="color: var(--primary-blue); margin-bottom: 1rem;">while Loop</h4>
+                    <p>Execute code while condition is true.</p>
+                    <div class="code-block">
+                        <code>
+int i = 0;
+while (i < 5) {
+    System.out.println(i);
+    i++;
+}
+                        </code>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 style="color: var(--primary-blue); margin-bottom: 1rem;">do-while Loop</h4>
+                    <p>Execute code at least once, then repeat while true.</p>
+                    <div class="code-block">
+                        <code>
+int i = 0;
+do {
+    System.out.println(i);
+    i++;
+} while (i < 5);
+                        </code>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 style="color: var(--primary-blue); margin-bottom: 1rem;">Enhanced for Loop</h4>
+                    <p>Iterate through array or collection elements.</p>
+                    <div class="code-block">
+                        <code>
+int[] nums = {1, 2, 3, 4, 5};
+for (int num : nums) {
+    System.out.println(num);
+}
+                        </code>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Arrays -->
+        <div class="card mb-xl">
+            <h2>Arrays: Storing Collections</h2>
+            <p>
+                An array is a container that holds multiple values of the same type. Arrays are indexed starting from 0.
+            </p>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Array Declaration</h4>
+            <div class="code-block">
+                <code>
+// Declaration and initialization
+int[] numbers = {1, 2, 3, 4, 5};
+
+// Declaration with size
+String[] names = new String[10];
+
+// Access array elements
+int first = numbers[0];  // 1
+names[0] = "Alice";
+
+// Array length
+int length = numbers.length;  // 5
+                </code>
+            </div>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Multidimensional Arrays</h4>
+            <div class="code-block">
+                <code>
+// 2D Array
+int[][] matrix = {
+    {1, 2, 3},
+    {4, 5, 6},
+    {7, 8, 9}
+};
+
+// Access elements
+int element = matrix[0][1];  // 2
+                </code>
+            </div>
+        </div>
+
+        <!-- Methods -->
+        <div class="card mb-xl">
+            <h2>Methods: Reusable Code</h2>
+            <p>
+                A method is a block of code that performs a specific task. Methods promote code reusability and organization.
+            </p>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Method Structure</h4>
+            <div class="code-block">
+                <span class="code-block-label">Java Method Syntax</span>
+                <code>
+public static returnType methodName(paramType param1, paramType param2) {
+    // Method body
+    // Perform some action
+    return result;  // If returnType is not void
+}
+
+// Example
+public static int add(int a, int b) {
+    return a + b;
+}
+
+// Calling method
+int sum = add(5, 10);  // sum = 15
+                </code>
+            </div>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Method Components</h4>
+            <ul style="margin-left: 1.5rem;">
+                <li><strong>Access Modifier:</strong> public, private, protected, default</li>
+                <li><strong>Return Type:</strong> void (no return), int, String, etc.</li>
+                <li><strong>Method Name:</strong> Should be descriptive and follow naming conventions</li>
+                <li><strong>Parameters:</strong> Input values the method accepts</li>
+                <li><strong>Method Body:</strong> Code that executes when method is called</li>
+            </ul>
+        </div>
+
+        <!-- Control Flow -->
+        <div class="card mb-xl">
+            <h2>Control Flow: Making Decisions</h2>
+            <p>
+                Control flow statements allow your program to make decisions and execute different code based on conditions.
+            </p>
+
+            <div class="grid-2" style="margin-top: 2rem;">
+                <div>
+                    <h4 style="color: var(--primary-blue); margin-bottom: 1rem;">if-else</h4>
+                    <div class="code-block">
+                        <code>
+if (age >= 18) {
+    System.out.println("Adult");
+} else if (age >= 13) {
+    System.out.println("Teen");
+} else {
+    System.out.println("Child");
+}
+                        </code>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 style="color: var(--primary-blue); margin-bottom: 1rem;">switch</h4>
+                    <div class="code-block">
+                        <code>
+switch (day) {
+    case 1:
+        System.out.println("Monday");
+        break;
+    case 2:
+        System.out.println("Tuesday");
+        break;
+    default:
+        System.out.println("Other");
+}
+                        </code>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Practice Guide -->
+        <div class="card mb-xl" style="background: var(--gradient-subtle);">
+            <h2 style="color: var(--primary-blue);">Practice Exercises</h2>
+            
+            <div class="grid-2" style="margin-top: 2rem;">
+                <div style="padding: 1rem; background: white; border-radius: 0.5rem; border: 1px solid var(--gray-300);">
+                    <h5 style="color: var(--primary-blue);">Exercise 1: Calculator</h5>
+                    <p>Create a method that takes two numbers and an operator, then returns the result.</p>
+                </div>
+
+                <div style="padding: 1rem; background: white; border-radius: 0.5rem; border: 1px solid var(--gray-300);">
+                    <h5 style="color: var(--primary-blue);">Exercise 2: Grade Evaluator</h5>
+                    <p>Write a program that assigns letter grades based on numeric scores using if-else statements.</p>
+                </div>
+
+                <div style="padding: 1rem; background: white; border-radius: 0.5rem; border: 1px solid var(--gray-300);">
+                    <h5 style="color: var(--primary-blue);">Exercise 3: Array Sum</h5>
+                    <p>Create a method that calculates the sum of all elements in an array using loops.</p>
+                </div>
+
+                <div style="padding: 1rem; background: white; border-radius: 0.5rem; border: 1px solid var(--gray-300);">
+                    <h5 style="color: var(--primary-blue);">Exercise 4: Fibonacci Sequence</h5>
+                    <p>Write a program that generates the Fibonacci sequence up to n terms.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA -->
+        <div style="text-align: center; padding: 2rem; background: var(--gradient-primary); color: white; border-radius: 1rem;">
+            <h3 style="color: white; margin-bottom: 1rem;">Ready for Object-Oriented Programming?</h3>
+            <p style="color: rgba(255, 255, 255, 0.9); margin-bottom: 1.5rem;">
+                Master the fundamentals and move on to OOP concepts like classes, inheritance, and polymorphism.
+            </p>
+            <a href="/oop-concepts" class="btn btn-secondary btn-lg">Learn OOP Concepts</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

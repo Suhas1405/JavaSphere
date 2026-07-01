@@ -1,0 +1,447 @@
+{% extends 'base.html' %}
+
+{% block title %}Java Frameworks - JavaSphere{% endblock %}
+
+{% block content %}
+<!-- Hero -->
+<section class="hero" style="padding: 4rem 0 2rem;">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Java Frameworks</h1>
+            <p class="hero-subtitle">
+                Master Spring, Spring Boot, Hibernate, and modern frameworks for enterprise Java development
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Main Content -->
+<section class="section">
+    <div class="container">
+        <div class="grid-2">
+            <!-- Spring Framework -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">🌱 Spring Framework</div>
+                    <div class="app-card-subtitle">Core Foundation</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Spring is a comprehensive framework for building enterprise Java applications. 
+                        It provides dependency injection, AOP, and a robust ecosystem of tools.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Key Features</h5>
+                    <ul class="app-card-list">
+                        <li>Dependency Injection (DI)</li>
+                        <li>Aspect-Oriented Programming</li>
+                        <li>Transaction Management</li>
+                        <li>Data Access Framework</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Use Cases</h5>
+                    <p>Enterprise web applications, service-oriented architectures, complex applications</p>
+                </div>
+
+                <div class="app-card-badge">🏗️ Enterprise Standard</div>
+            </div>
+
+            <!-- Spring Boot -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">⚡ Spring Boot</div>
+                    <div class="app-card-subtitle">Rapid Development</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Spring Boot simplifies Spring application development by eliminating boilerplate and providing 
+                        sensible defaults. Build production-ready applications with minimal configuration.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Key Features</h5>
+                    <ul class="app-card-list">
+                        <li>Auto-configuration</li>
+                        <li>Embedded servers</li>
+                        <li>Starter dependencies</li>
+                        <li>Production-ready features</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Use Cases</h5>
+                    <p>Microservices, REST APIs, cloud applications, rapid prototyping</p>
+                </div>
+
+                <div class="app-card-badge">🚀 Most Popular</div>
+            </div>
+
+            <!-- Hibernate -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">🗄️ Hibernate</div>
+                    <div class="app-card-subtitle">ORM Framework</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Hibernate is an Object-Relational Mapping (ORM) framework that simplifies database operations 
+                        by mapping Java objects to database tables.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Key Features</h5>
+                    <ul class="app-card-list">
+                        <li>Object-Relational Mapping</li>
+                        <li>HQL (Hibernate Query Language)</li>
+                        <li>Lazy loading</li>
+                        <li>Transaction management</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Use Cases</h5>
+                    <p>Database persistence, complex queries, enterprise data access</p>
+                </div>
+
+                <div class="app-card-badge">💾 Database Standard</div>
+            </div>
+
+            <!-- Spring Data JPA -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">📊 Spring Data JPA</div>
+                    <div class="app-card-subtitle">Simplified Data Access</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Spring Data JPA provides a high-level abstraction for data access, eliminating boilerplate code 
+                        and making database operations simpler and more intuitive.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Key Features</h5>
+                    <ul class="app-card-list">
+                        <li>Repository abstraction</li>
+                        <li>Query methods</li>
+                        <li>Pagination & sorting</li>
+                        <li>Custom queries</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Use Cases</h5>
+                    <p>CRUD operations, data queries, Spring Boot applications</p>
+                </div>
+
+                <div class="app-card-badge">⚙️ Modern Approach</div>
+            </div>
+
+            <!-- Spring MVC -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">🎯 Spring MVC</div>
+                    <div class="app-card-subtitle">Web Framework</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Spring MVC is a web framework that implements the Model-View-Controller pattern for building 
+                        web applications with clean separation of concerns.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Key Features</h5>
+                    <ul class="app-card-list">
+                        <li>Model-View-Controller</li>
+                        <li>Request mapping</li>
+                        <li>Form handling</li>
+                        <li>View resolvers</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Use Cases</h5>
+                    <p>Traditional web applications, server-side rendering, JSP applications</p>
+                </div>
+
+                <div class="app-card-badge">🖥️ Web Development</div>
+            </div>
+
+            <!-- Struts 2 -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">🎪 Apache Struts 2</div>
+                    <div class="app-card-subtitle">Action-Based Framework</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Apache Struts 2 is an action-based web framework for building Java web applications 
+                        with emphasis on developer productivity.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Key Features</h5>
+                    <ul class="app-card-list">
+                        <li>Action-based architecture</li>
+                        <li>Powerful validation</li>
+                        <li>Interceptors</li>
+                        <li>Template tags</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Use Cases</h5>
+                    <p>Legacy web applications, complex form handling</p>
+                </div>
+
+                <div class="app-card-badge">📜 Legacy Support</div>
+            </div>
+
+            <!-- Spark Framework -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">✨ Spark Framework</div>
+                    <div class="app-card-subtitle">Lightweight Web</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Spark is a lightweight web framework inspired by Sinatra, perfect for building microservices 
+                        and REST APIs with minimal overhead.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Key Features</h5>
+                    <ul class="app-card-list">
+                        <li>Lightweight</li>
+                        <li>Fluent API</li>
+                        <li>Route definition</li>
+                        <li>Embedded server</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Use Cases</h5>
+                    <p>Microservices, REST APIs, quick prototypes</p>
+                </div>
+
+                <div class="app-card-badge">⚡ Minimalist</div>
+            </div>
+
+            <!-- Quarkus -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">🚀 Quarkus</div>
+                    <div class="app-card-subtitle">Cloud Native</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Quarkus is a cloud-native framework optimized for containerized deployments, 
+                        offering low memory usage and fast startup times.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Key Features</h5>
+                    <ul class="app-card-list">
+                        <li>Container optimized</li>
+                        <li>Fast boot time</li>
+                        <li>Low memory</li>
+                        <li>Native compilation</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Use Cases</h5>
+                    <p>Serverless, Kubernetes, microservices, cloud functions</p>
+                </div>
+
+                <div class="app-card-badge">☁️ Cloud Ready</div>
+            </div>
+
+            <!-- Micronaut -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">🎯 Micronaut</div>
+                    <div class="app-card-subtitle">Modern Framework</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Micronaut is a modern JVM framework for building modular, distributed microservices, 
+                        with focus on low memory footprint.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Key Features</h5>
+                    <ul class="app-card-list">
+                        <li>Low memory usage</li>
+                        <li>Compile-time DI</li>
+                        <li>Service discovery</li>
+                        <li>Config management</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Use Cases</h5>
+                    <p>Microservices, serverless, distributed systems</p>
+                </div>
+
+                <div class="app-card-badge">🔧 Lightweight</div>
+            </div>
+
+            <!-- Grails -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">🚂 Grails</div>
+                    <div class="app-card-subtitle">Rapid Web Development</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Grails is a web application framework built on Groovy that enables rapid development 
+                        of web applications with convention over configuration.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Key Features</h5>
+                    <ul class="app-card-list">
+                        <li>Convention over config</li>
+                        <li>Groovy language</li>
+                        <li>Scaffolding</li>
+                        <li>Plugin ecosystem</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Use Cases</h5>
+                    <p>Rapid web development, database-driven applications</p>
+                </div>
+
+                <div class="app-card-badge">🎨 RAD</div>
+            </div>
+
+            <!-- Play Framework -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">🎮 Play Framework</div>
+                    <div class="app-card-subtitle">Reactive Web</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Play is a reactive web framework for building fast, scalable, real-time applications 
+                        with integrated testing and live reload.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Key Features</h5>
+                    <ul class="app-card-list">
+                        <li>Reactive streams</li>
+                        <li>Built-in testing</li>
+                        <li>Live reload</li>
+                        <li>REST API support</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Use Cases</h5>
+                    <p>Real-time applications, REST APIs, reactive systems</p>
+                </div>
+
+                <div class="app-card-badge">⚡ Reactive</div>
+            </div>
+        </div>
+
+        <!-- Framework Comparison -->
+        <div style="margin-top: 4rem; padding: 2rem; background: var(--gray-100); border-radius: 1rem;">
+            <h2 style="text-align: center; margin-bottom: 2rem;">Choosing the Right Framework</h2>
+            
+            <table style="width: 100%; border-collapse: collapse;">
+                <thead>
+                    <tr style="background: var(--primary-blue); color: white;">
+                        <th style="padding: 1rem; text-align: left;">Framework</th>
+                        <th style="padding: 1rem; text-align: left;">Best For</th>
+                        <th style="padding: 1rem; text-align: left;">Learning Curve</th>
+                        <th style="padding: 1rem; text-align: left;">Performance</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="border: 1px solid var(--gray-300);">
+                        <td style="padding: 1rem;"><strong>Spring Boot</strong></td>
+                        <td style="padding: 1rem;">Microservices, REST APIs</td>
+                        <td style="padding: 1rem;">Medium</td>
+                        <td style="padding: 1rem;">Excellent</td>
+                    </tr>
+                    <tr style="border: 1px solid var(--gray-300); background: white;">
+                        <td style="padding: 1rem;"><strong>Quarkus</strong></td>
+                        <td style="padding: 1rem;">Cloud-native, serverless</td>
+                        <td style="padding: 1rem;">Medium</td>
+                        <td style="padding: 1rem;">Excellent</td>
+                    </tr>
+                    <tr style="border: 1px solid var(--gray-300);">
+                        <td style="padding: 1rem;"><strong>Spring MVC</strong></td>
+                        <td style="padding: 1rem;">Traditional web apps</td>
+                        <td style="padding: 1rem;">Medium</td>
+                        <td style="padding: 1rem;">High</td>
+                    </tr>
+                    <tr style="border: 1px solid var(--gray-300); background: white;">
+                        <td style="padding: 1rem;"><strong>Spark</strong></td>
+                        <td style="padding: 1rem;">Lightweight APIs</td>
+                        <td style="padding: 1rem;">Easy</td>
+                        <td style="padding: 1rem;">High</td>
+                    </tr>
+                    <tr style="border: 1px solid var(--gray-300);">
+                        <td style="padding: 1rem;"><strong>Grails</strong></td>
+                        <td style="padding: 1rem;">Rapid development</td>
+                        <td style="padding: 1rem;">Easy</td>
+                        <td style="padding: 1rem;">Medium</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- CTA -->
+        <div style="margin-top: 4rem; text-align: center; padding: 2rem; background: var(--gradient-primary); color: white; border-radius: 1rem;">
+            <h3 style="color: white; margin-bottom: 1rem;">Start Building with Frameworks</h3>
+            <p style="color: rgba(255, 255, 255, 0.9); margin-bottom: 1.5rem;">
+                Learn project structures, best practices, and build real-world applications.
+            </p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="/projects" class="btn btn-secondary btn-lg">View Projects</a>
+                <a href="/roadmap" class="btn btn-outline btn-lg" style="color: white; border-color: white;">View Roadmap</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

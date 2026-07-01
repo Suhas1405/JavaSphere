@@ -1,0 +1,515 @@
+{% extends 'base.html' %}
+
+{% block title %}Java Applications - JavaSphere{% endblock %}
+
+{% block content %}
+<!-- Hero -->
+<section class="hero" style="padding: 4rem 0 2rem;">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Java Applications</h1>
+            <p class="hero-subtitle">
+                Explore how Java powers the world's most critical systems and applications
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Main Content -->
+<section class="section">
+    <div class="container">
+        <div class="grid-2">
+            <!-- Desktop Applications -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">📊 Desktop Applications</div>
+                    <div class="app-card-subtitle">GUI & Standalone Apps</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Desktop applications are standalone programs that run on personal computers. 
+                        Java enables cross-platform desktop apps using Swing, JavaFX, and AWT frameworks.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Why Java Is Used</h5>
+                    <ul class="app-card-list">
+                        <li>Cross-platform compatibility</li>
+                        <li>Rich GUI libraries</li>
+                        <li>Strong OOP foundation</li>
+                        <li>Extensive tool support</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Real-World Examples</h5>
+                    <p>IntelliJ IDEA, Eclipse IDE, Apache NetBeans, LibreOffice</p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Industry Use</h5>
+                    <p>IDEs, productivity tools, data analysis tools, scientific applications</p>
+                </div>
+
+                <div class="app-card-badge">💻 Developer Favorite</div>
+            </div>
+
+            <!-- Android Applications -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">📱 Mobile Applications</div>
+                    <div class="app-card-subtitle">Android & Cross-Platform</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Mobile applications run on smartphones and tablets. Java is the primary language for Android development, 
+                        reaching billions of users worldwide.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Why Java Is Used</h5>
+                    <ul class="app-card-list">
+                        <li>Official Android language</li>
+                        <li>Billions of devices</li>
+                        <li>Rich development tools</li>
+                        <li>Strong community support</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Real-World Examples</h5>
+                    <p>Instagram, Twitter, Uber, Spotify, WhatsApp</p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Industry Use</h5>
+                    <p>Consumer apps, enterprise mobile, gaming, social media</p>
+                </div>
+
+                <div class="app-card-badge">🚀 Massive Impact</div>
+            </div>
+
+            <!-- Banking Systems -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">🏦 Banking Systems</div>
+                    <div class="app-card-subtitle">Financial Infrastructure</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Core banking systems handle transactions, account management, and financial operations. 
+                        Java powers mission-critical banking infrastructure worldwide.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Why Java Is Used</h5>
+                    <ul class="app-card-list">
+                        <li>High reliability</li>
+                        <li>Strong security</li>
+                        <li>Scalability</li>
+                        <li>Long-term support</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Real-World Examples</h5>
+                    <p>JPMorgan Chase, Bank of America, Barclays, HSBC</p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Industry Use</h5>
+                    <p>Core banking, payment processing, fraud detection, trading systems</p>
+                </div>
+
+                <div class="app-card-badge">💰 Critical System</div>
+            </div>
+
+            <!-- Enterprise Systems -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">🏢 Enterprise Systems</div>
+                    <div class="app-card-subtitle">Large-Scale Business Apps</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Enterprise applications manage business operations at scale. Java is the standard for building 
+                        large, complex, mission-critical enterprise systems.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Why Java Is Used</h5>
+                    <ul class="app-card-list">
+                        <li>Handles thousands of users</li>
+                        <li>Enterprise frameworks</li>
+                        <li>Integration capabilities</li>
+                        <li>Cost-effective</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Real-World Examples</h5>
+                    <p>SAP, Oracle, Salesforce integrations, Siebel</p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Industry Use</h5>
+                    <p>ERP systems, CRM platforms, supply chain, human resources</p>
+                </div>
+
+                <div class="app-card-badge">⚙️ Enterprise Standard</div>
+            </div>
+
+            <!-- Web Applications -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">🌐 Web Applications</div>
+                    <div class="app-card-subtitle">Server & Backend</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Web applications run on servers and are accessed through browsers. Java is a leading backend technology 
+                        for building scalable web applications.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Why Java Is Used</h5>
+                    <ul class="app-card-list">
+                        <li>Spring & Spring Boot</li>
+                        <li>REST API development</li>
+                        <li>High concurrency</li>
+                        <li>Mature ecosystem</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Real-World Examples</h5>
+                    <p>LinkedIn, Amazon, Netflix, eBay, Pinterest</p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Industry Use</h5>
+                    <p>E-commerce, social media, content delivery, real-time applications</p>
+                </div>
+
+                <div class="app-card-badge">🚀 Web Standard</div>
+            </div>
+
+            <!-- Cloud Applications -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">☁️ Cloud Applications</div>
+                    <div class="app-card-subtitle">Cloud-Native & Microservices</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Cloud applications run on cloud platforms like AWS, Google Cloud, and Azure. 
+                        Java powers cloud infrastructure and microservices.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Why Java Is Used</h5>
+                    <ul class="app-card-list">
+                        <li>Microservices frameworks</li>
+                        <li>Container support (Docker)</li>
+                        <li>Kubernetes integration</li>
+                        <li>Scalability</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Real-World Examples</h5>
+                    <p>AWS Lambda, Google Cloud Run, Azure Functions</p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Industry Use</h5>
+                    <p>Microservices, serverless computing, cloud infrastructure, DevOps</p>
+                </div>
+
+                <div class="app-card-badge">🌟 Future-Ready</div>
+            </div>
+
+            <!-- Healthcare Software -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">⚕️ Healthcare Software</div>
+                    <div class="app-card-subtitle">Medical & Hospital Systems</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Healthcare software manages patient records, medical imaging, and hospital operations. 
+                        Java is used for building HIPAA-compliant healthcare applications.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Why Java Is Used</h5>
+                    <ul class="app-card-list">
+                        <li>HIPAA compliance</li>
+                        <li>Data security</li>
+                        <li>Reliability</li>
+                        <li>Integration</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Real-World Examples</h5>
+                    <p>Epic Systems, Cerner, IBM Watson Health</p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Industry Use</h5>
+                    <p>Electronic Health Records (EHR), medical imaging, telemedicine, pharmacy systems</p>
+                </div>
+
+                <div class="app-card-badge">🏥 Life-Saving</div>
+            </div>
+
+            <!-- IoT Systems -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">📡 IoT Systems</div>
+                    <div class="app-card-subtitle">Internet of Things</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        IoT applications connect physical devices to the internet. Java is used for embedded systems, 
+                        edge computing, and IoT platforms.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Why Java Is Used</h5>
+                    <ul class="app-card-list">
+                        <li>Java ME for embedded</li>
+                        <li>Platform independence</li>
+                        <li>Lightweight runtime</li>
+                        <li>Security features</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Real-World Examples</h5>
+                    <p>Smart home devices, industrial IoT, connected cars, wearables</p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Industry Use</h5>
+                    <p>Smart cities, industrial automation, agriculture, smart devices</p>
+                </div>
+
+                <div class="app-card-badge">🔌 Connected Future</div>
+            </div>
+
+            <!-- AI & ML Applications -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">🤖 AI & ML Applications</div>
+                    <div class="app-card-subtitle">Artificial Intelligence</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        AI and machine learning applications power recommendation systems, chatbots, and predictive analytics. 
+                        Java has growing ML capabilities.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Why Java Is Used</h5>
+                    <ul class="app-card-list">
+                        <li>ML libraries (TensorFlow)</li>
+                        <li>Deep learning frameworks</li>
+                        <li>Production deployment</li>
+                        <li>Performance</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Real-World Examples</h5>
+                    <p>Netflix recommendations, Gmail spam filter, autonomous vehicles</p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Industry Use</h5>
+                    <p>Recommendation engines, chatbots, fraud detection, predictive analytics</p>
+                </div>
+
+                <div class="app-card-badge">🧠 Intelligent Systems</div>
+            </div>
+
+            <!-- ERP Software -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">📊 ERP Software</div>
+                    <div class="app-card-subtitle">Enterprise Resource Planning</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        ERP systems integrate all business processes into one unified system. Java powers most enterprise ERP solutions worldwide.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Why Java Is Used</h5>
+                    <ul class="app-card-list">
+                        <li>Complex business logic</li>
+                        <li>Scalability</li>
+                        <li>Integration</li>
+                        <li>Long lifecycle</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Real-World Examples</h5>
+                    <p>SAP ERP, Oracle ERP Cloud, Infor</p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Industry Use</h5>
+                    <p>Finance, HR, inventory, procurement, supply chain</p>
+                </div>
+
+                <div class="app-card-badge">🏭 Business Critical</div>
+            </div>
+
+            <!-- CRM Systems -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">👥 CRM Systems</div>
+                    <div class="app-card-subtitle">Customer Relationship Management</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        CRM systems manage customer interactions and business relationships. Java-based CRM platforms 
+                        help companies build strong customer relationships.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Why Java Is Used</h5>
+                    <ul class="app-card-list">
+                        <li>Data management</li>
+                        <li>Multi-tenant architecture</li>
+                        <li>Customization</li>
+                        <li>Integration</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Real-World Examples</h5>
+                    <p>Salesforce, Microsoft Dynamics, HubSpot</p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Industry Use</h5>
+                    <p>Sales, customer service, marketing automation, analytics</p>
+                </div>
+
+                <div class="app-card-badge">💼 Sales Enabler</div>
+            </div>
+
+            <!-- Financial Systems -->
+            <div class="app-card">
+                <div class="app-card-header">
+                    <div class="app-card-title">💹 Financial Systems</div>
+                    <div class="app-card-subtitle">Trading & Investment Platforms</div>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>What It Is</h5>
+                    <p>
+                        Financial trading systems execute millions of transactions daily. Java powers trading platforms, 
+                        investment systems, and financial markets infrastructure.
+                    </p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Why Java Is Used</h5>
+                    <ul class="app-card-list">
+                        <li>Low-latency execution</li>
+                        <li>High throughput</li>
+                        <li>Reliability</li>
+                        <li>Regulatory compliance</li>
+                    </ul>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Real-World Examples</h5>
+                    <p>Bloomberg Terminal, E*TRADE, Robinhood</p>
+                </div>
+
+                <div class="app-card-section">
+                    <h5>Industry Use</h5>
+                    <p>Stock trading, cryptocurrency exchanges, derivatives trading, portfolio management</p>
+                </div>
+
+                <div class="app-card-badge">📈 High-Stakes</div>
+            </div>
+        </div>
+
+        <!-- Statistics -->
+        <div style="margin-top: 4rem; padding: 3rem; background: var(--gradient-subtle); border-radius: 1rem; text-align: center;">
+            <h2 style="color: var(--primary-blue); margin-bottom: 2rem;">Java's Global Impact</h2>
+            
+            <div class="grid-4">
+                <div>
+                    <div style="font-size: 2.5rem; font-weight: 800; color: var(--primary-blue);">3B+</div>
+                    <p style="margin-top: 0.5rem;">Devices Running Java</p>
+                </div>
+                <div>
+                    <div style="font-size: 2.5rem; font-weight: 800; color: var(--primary-purple);">10M+</div>
+                    <p style="margin-top: 0.5rem;">Java Developers</p>
+                </div>
+                <div>
+                    <div style="font-size: 2.5rem; font-weight: 800; color: var(--accent-cyan);">90%</div>
+                    <p style="margin-top: 0.5rem;">Fortune 500 Use Java</p>
+                </div>
+                <div>
+                    <div style="font-size: 2.5rem; font-weight: 800; color: var(--accent-emerald);">30+</div>
+                    <p style="margin-top: 0.5rem;">Years of Excellence</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA -->
+        <div style="margin-top: 4rem; text-align: center; padding: 2rem; background: var(--gradient-primary); color: white; border-radius: 1rem;">
+            <h3 style="color: white; margin-bottom: 1rem;">Start Building Java Applications</h3>
+            <p style="color: rgba(255, 255, 255, 0.9); margin-bottom: 1.5rem;">
+                Learn advanced Java concepts and frameworks to build production-ready applications.
+            </p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="/frameworks" class="btn btn-secondary btn-lg">Explore Frameworks</a>
+                <a href="/advanced-java" class="btn btn-outline btn-lg" style="color: white; border-color: white;">Advanced Topics</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

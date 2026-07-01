@@ -1,0 +1,338 @@
+{% extends 'base.html' %}
+
+{% block title %}History of Java - JavaSphere{% endblock %}
+
+{% block content %}
+<!-- Hero -->
+<section class="hero" style="padding: 4rem 0 2rem;">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">History of Java</h1>
+            <p class="hero-subtitle">
+                From Green Team to Global Standard: The Journey of Java Programming Language
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Main Content -->
+<section class="section">
+    <div class="container container-narrow">
+        <!-- James Gosling -->
+        <div class="card mb-xl">
+            <h2>James Gosling: The Father of Java</h2>
+            
+            <div style="display: flex; gap: 2rem; margin-top: 2rem; align-items: center;">
+                <div style="flex: 1;">
+                    <p>
+                        <strong>James Gosling</strong> is a legendary Canadian computer scientist and one of the most influential figures in programming history. 
+                        Born in 1955, Gosling earned his PhD from the University of Alberta and joined Sun Microsystems in 1984, where he revolutionized the computing world.
+                    </p>
+                    <p>
+                        At Sun Microsystems, Gosling led the team that created Java. Known for his meticulous attention to detail and visionary thinking, 
+                        he is often called "The Father of Java." His design decisions and principles still guide Java development today.
+                    </p>
+                    <p>
+                        <strong>Key Achievements:</strong>
+                    </p>
+                    <ul style="margin-left: 1.5rem;">
+                        <li>Created the Java programming language (1995)</li>
+                        <li>Pioneered the concept of "Write Once, Run Anywhere"</li>
+                        <li>Designed the JVM (Java Virtual Machine)</li>
+                        <li>Influenced object-oriented programming standards</li>
+                        <li>Received numerous awards and honors</li>
+                    </ul>
+                </div>
+                
+                <div style="flex: 1; text-align: center;">
+                    <div style="width: 200px; height: 200px; background: var(--gradient-primary); border-radius: 1rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem; margin: 0 auto;">
+                        <img src="{{ url_for('static', filename='images/james_gosling.jpg') }}" alt="James Gosling" style="width: 200%; height: 200%; object-fit: cover; border-radius: 1rem;">
+                    </div>
+                    <p style="margin-top: 1rem; color: var(--gray-600); font-size: 0.875rem;">James Gosling</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="mb-xl">
+            <h2 style="text-align: center; margin-bottom: 2rem;">Java Evolution Timeline</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1991</div>
+                        <div class="timeline-title">The Green Project</div>
+                        <div class="timeline-description">
+                            James Gosling and his team at Sun Microsystems started the "Green Project" to develop technology for interactive television. 
+                            They needed a platform-independent language that could work across different devices.
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1992</div>
+                        <div class="timeline-title">OAK Language Created</div>
+                        <div class="timeline-description">
+                            The team initially called the language "Oak," inspired by the oak tree outside Gosling's window. 
+                            Oak was designed to be simple, robust, and platform-independent.
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1995</div>
+                        <div class="timeline-title">Java 1.0 Released</div>
+                        <div class="timeline-description">
+                            The language was renamed to "Java" (a type of coffee) and officially launched on May 23, 1995. 
+                            This version introduced the JVM and the concept of bytecode compilation, enabling platform independence.
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1996</div>
+                        <div class="timeline-title">Applets Revolution</div>
+                        <div class="timeline-description">
+                            Java 1.0.2 brought applets which could run in web browsers. This feature made Java extremely popular on the web. 
+                            Sun spent millions marketing Java as the future of web development.
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1997-1998</div>
+                        <div class="timeline-title">Rapid Growth</div>
+                        <div class="timeline-description">
+                            Java 1.1 introduced inner classes and event delegation model. Java became incredibly popular in enterprise development. 
+                            The language was gaining rapid adoption in corporate environments.
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2000</div>
+                        <div class="timeline-title">J2EE Introduction</div>
+                        <div class="timeline-description">
+                            Java 2 platform introduced J2EE (Java 2 Platform, Enterprise Edition), specifically designed for enterprise applications. 
+                            This established Java as the enterprise standard.
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2004</div>
+                        <div class="timeline-title">Java 5.0 - Major Upgrade</div>
+                        <div class="timeline-description">
+                            Java 5.0 introduced generics, enums, annotations, varargs, and the enhanced for loop. 
+                            This version brought significant improvements to code readability and type safety.
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2006</div>
+                        <div class="timeline-title">Open Source Release</div>
+                        <div class="timeline-description">
+                            Sun Microsystems released most of Java as open source under the GPL license. This decision democratized Java 
+                            and allowed the community to contribute to its development.
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2010</div>
+                        <div class="timeline-title">Oracle Acquisition</div>
+                        <div class="timeline-description">
+                            Oracle Corporation acquired Sun Microsystems for $7.4 billion. This acquisition brought Java under Oracle's stewardship, 
+                            ensuring continued development and support.
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2014</div>
+                        <div class="timeline-title">Java 8 - Lambdas & Streams</div>
+                        <div class="timeline-description">
+                            Java 8 introduced lambda expressions, the Stream API, and functional programming features. 
+                            This modernization attracted developers looking for functional programming capabilities.
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2017</div>
+                        <div class="timeline-title">Java 9+ Modular Release</div>
+                        <div class="timeline-description">
+                            Java 9 introduced the Java Platform Module System (JPMS) for better code organization. 
+                            Oracle also switched to a 6-month release cycle for faster innovation.
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2021-Present</div>
+                        <div class="timeline-title">Modern Java Era</div>
+                        <div class="timeline-description">
+                            Java 17 introduced records and sealed classes. Java continues to evolve with new features every 6 months. 
+                            LTS (Long-Term Support) releases every 3 years ensure stability for enterprises.
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Java Versions Comparison -->
+        <div class="card mb-xl">
+            <h2>Major Java Versions</h2>
+            
+            <div class="grid-2" style="margin-top: 2rem;">
+                <div class="app-card">
+                    <div class="app-card-title">Java 1.0 (1995)</div>
+                    <div class="app-card-subtitle">Foundation</div>
+                    <ul class="app-card-list" style="margin-bottom: 1rem;">
+                        <li>JVM and bytecode</li>
+                        <li>Object-oriented</li>
+                        <li>Platform independent</li>
+                        <li>Applets support</li>
+                    </ul>
+                </div>
+
+                <div class="app-card">
+                    <div class="app-card-title">Java 5.0 (2004)</div>
+                    <div class="app-card-subtitle">Enhanced</div>
+                    <ul class="app-card-list" style="margin-bottom: 1rem;">
+                        <li>Generics</li>
+                        <li>Enums</li>
+                        <li>Annotations</li>
+                        <li>Enhanced for loop</li>
+                    </ul>
+                </div>
+
+                <div class="app-card">
+                    <div class="app-card-title">Java 8 (2014)</div>
+                    <div class="app-card-subtitle">Modern Features</div>
+                    <ul class="app-card-list" style="margin-bottom: 1rem;">
+                        <li>Lambda expressions</li>
+                        <li>Stream API</li>
+                        <li>Functional interfaces</li>
+                        <li>Date/Time API</li>
+                    </ul>
+                </div>
+
+                <div class="app-card">
+                    <div class="app-card-title">Java 11+ (2018+)</div>
+                    <div class="app-card-subtitle">Evolution</div>
+                    <ul class="app-card-list" style="margin-bottom: 1rem;">
+                        <li>Module system</li>
+                        <li>Local type inference (var)</li>
+                        <li>Records</li>
+                        <li>Sealed classes</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Impact Section -->
+        <div class="card mb-xl" style="background: var(--gradient-subtle);">
+            <h2 style="color: var(--primary-blue);">Java's Impact on Computing</h2>
+            
+            <div class="grid-2" style="margin-top: 2rem;">
+                <div>
+                    <h4 style="color: var(--primary-blue);">🌍 Worldwide Adoption</h4>
+                    <p>
+                        Java became the standard language for enterprise applications globally. Millions of developers use Java, 
+                        and billions of devices run Java-based applications.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 style="color: var(--primary-blue);">💼 Enterprise Standard</h4>
+                    <p>
+                        Java established itself as the go-to language for large-scale, mission-critical applications. 
+                        It powers most of the world's banking and financial systems.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 style="color: var(--primary-blue);">📱 Mobile Revolution</h4>
+                    <p>
+                        Java became the primary language for Android development, reaching billions of mobile users worldwide. 
+                        This made Java relevant even in the mobile era.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 style="color: var(--primary-blue);">🏗️ Architecture Innovation</h4>
+                    <p>
+                        Java's bytecode and JVM concept influenced many languages. The JVM became a polyglot platform hosting Kotlin, 
+                        Scala, Clojure, and others.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 style="color: var(--primary-blue);">🚀 Framework Ecosystem</h4>
+                    <p>
+                        Frameworks like Spring, Hibernate, and others made Java development faster and more elegant. 
+                        This ecosystem is unmatched in the programming world.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 style="color: var(--primary-blue);">🔄 Continuous Evolution</h4>
+                    <p>
+                        Java's commitment to backward compatibility while adding modern features keeps it relevant. 
+                        It evolves without breaking existing code.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fun Facts -->
+        <div class="card mb-xl">
+            <h2>Fun Facts About Java</h2>
+            
+            <ul style="margin-left: 1.5rem; line-height: 2;">
+                <li><strong>The Name:</strong> Java is named after an Indonesian island known for its coffee production. The team brainstormed and chose "Java" as it was catchy and related to coffee culture.</li>
+                <li><strong>Billions of Devices:</strong> Over 3 billion devices run Java today. It's installed on more devices than any other programming language.</li>
+                <li><strong>WORA Philosophy:</strong> "Write Once, Run Anywhere" became Java's mantra and solved the cross-platform development problem of the 1990s.</li>
+                <li><strong>The Duke Mascot:</strong> Java has an official mascot called Duke, created for the Java Cup - a coffee cup with animated features.</li>
+                <li><strong>Applets Era:</strong> Java applets were hugely popular in the 1990s but were eventually phased out as web browsers moved to modern technologies.</li>
+                <li><strong>JVM Polyglot:</strong> The JVM hosts over 200 programming languages. Developers can write in Kotlin, Scala, Groovy, Clojure, and more, all running on the JVM.</li>
+                <li><strong>Backward Compatibility:</strong> Java's commitment to backward compatibility means code written 20+ years ago can still run on modern JVMs without modification.</li>
+            </ul>
+        </div>
+
+        <!-- CTA -->
+        <div style="text-align: center; padding: 2rem; background: var(--gradient-primary); color: white; border-radius: 1rem;">
+            <h3 style="color: white; margin-bottom: 1rem;">Explore Java's Architecture & Components</h3>
+            <p style="color: rgba(255, 255, 255, 0.9); margin-bottom: 1.5rem;">
+                Understand JVM, JRE, JDK and how Java executes your code.
+            </p>
+            <a href="/architecture" class="btn btn-secondary btn-lg">Learn Architecture</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

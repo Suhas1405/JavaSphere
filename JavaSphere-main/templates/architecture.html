@@ -1,0 +1,291 @@
+{% extends 'base.html' %}
+
+{% block title %}Java Architecture - JavaSphere{% endblock %}
+
+{% block content %}
+<!-- Hero -->
+<section class="hero" style="padding: 4rem 0 2rem;">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Java Architecture</h1>
+            <p class="hero-subtitle">
+                Understand JVM, JRE, JDK, and the complete architecture behind Java's platform independence
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Main Content -->
+<section class="section">
+    <div class="container container-narrow">
+        <!-- Architecture Overview -->
+        <div class="card mb-xl">
+            <h2>Java Architecture Overview</h2>
+            <p>
+                Java's architecture is built on three fundamental layers that work together to provide platform independence 
+                and robust application execution. Understanding these layers is crucial for becoming a proficient Java developer.
+            </p>
+        </div>
+
+        <!-- The Three Components -->
+        <div class="mb-xl">
+            <h2 style="text-align: center; margin-bottom: 2rem;">The Three Pillars of Java</h2>
+            
+            <div class="grid-3">
+                <div class="card" style="border-left: 4px solid var(--primary-blue);">
+                    <h3 style="color: var(--primary-blue); margin-bottom: 1rem;">JDK</h3>
+                    <p style="margin-bottom: 1rem;">
+                        <strong>Java Development Kit</strong> is the complete software development environment for Java programmers.
+                    </p>
+                    <h5 style="color: var(--gray-700);">Includes:</h5>
+                    <ul style="margin-left: 1.5rem; font-size: 0.875rem;">
+                        <li>Java Compiler (javac)</li>
+                        <li>Debugger Tools</li>
+                        <li>JRE</li>
+                        <li>API Libraries</li>
+                        <li>Development Utilities</li>
+                    </ul>
+                </div>
+
+                <div class="card" style="border-left: 4px solid var(--primary-purple);">
+                    <h3 style="color: var(--primary-purple); margin-bottom: 1rem;">JRE</h3>
+                    <p style="margin-bottom: 1rem;">
+                        <strong>Java Runtime Environment</strong> is required to run Java applications on your computer.
+                    </p>
+                    <h5 style="color: var(--gray-700);">Includes:</h5>
+                    <ul style="margin-left: 1.5rem; font-size: 0.875rem;">
+                        <li>JVM</li>
+                        <li>Class Libraries</li>
+                        <li>Class Loader</li>
+                        <li>Bytecode Verifier</li>
+                        <li>Runtime Components</li>
+                    </ul>
+                </div>
+
+                <div class="card" style="border-left: 4px solid var(--accent-cyan);">
+                    <h3 style="color: var(--accent-cyan); margin-bottom: 1rem;">JVM</h3>
+                    <p style="margin-bottom: 1rem;">
+                        <strong>Java Virtual Machine</strong> is an abstract computing machine that executes Java bytecode.
+                    </p>
+                    <h5 style="color: var(--gray-700);">Functions:</h5>
+                    <ul style="margin-left: 1.5rem; font-size: 0.875rem;">
+                        <li>Bytecode Execution</li>
+                        <li>Memory Management</li>
+                        <li>Garbage Collection</li>
+                        <li>Security Checking</li>
+                        <li>JIT Compilation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Detailed Components -->
+        <div class="card mb-xl">
+            <h2>Understanding Each Component in Detail</h2>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Java Development Kit (JDK)</h3>
+            <p>
+                The JDK is a complete development environment. When you download Java from oracle.com, you're downloading the JDK. 
+                It contains everything you need to write, compile, and run Java applications.
+            </p>
+            <div class="code-block">
+                <span class="code-block-label">JDK Directory Structure</span>
+                <code>
+jdk/
+├── bin/          (Executables: javac, java, jar, etc.)
+├── lib/          (Java library classes and resources)
+├── include/      (C headers for JNI)
+├── jre/          (Java Runtime Environment)
+└── modules/      (Modular system files)
+                </code>
+            </div>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Java Runtime Environment (JRE)</h3>
+            <p>
+                The JRE is a subset of JDK that only includes runtime components. If you only need to run Java applications (not develop), 
+                you can install just the JRE. However, the JRE is typically included within the JDK.
+            </p>
+            <div class="code-block">
+                <span class="code-block-label">JRE Components</span>
+                <code>
+jre/
+├── bin/          (java.exe, javaw.exe, etc.)
+├── lib/          (Java libraries and classes)
+├── security/     (Security configuration files)
+└── conf/         (Configuration files)
+                </code>
+            </div>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Java Virtual Machine (JVM)</h3>
+            <p>
+                The JVM is an abstract computing machine that enables platform independence. It interprets and executes bytecode. 
+                Different JVM implementations exist for different operating systems, but they all execute the same bytecode identically.
+            </p>
+            <p>
+                <strong>Key JVM Responsibilities:</strong>
+            </p>
+            <ul style="margin-left: 1.5rem; margin-bottom: 1rem;">
+                <li><strong>Load Code:</strong> The class loader loads Java classes from disk or network</li>
+                <li><strong>Verify Code:</strong> The bytecode verifier checks for illegal operations</li>
+                <li><strong>Execute Code:</strong> The execution engine runs the bytecode</li>
+                <li><strong>Provide Runtime:</strong> Provides garbage collection, security, and memory management</li>
+            </ul>
+        </div>
+
+        <!-- Compilation and Execution -->
+        <div class="card mb-xl">
+            <h2>How Java Code Executes</h2>
+
+            <div style="position: relative; margin: 2rem 0; padding: 2rem; background: var(--gradient-subtle); border-radius: 1rem;">
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
+                    <div style="text-align: center; flex: 1; min-width: 120px;">
+                        <div style="font-size: 2rem; margin-bottom: 0.5rem;">📝</div>
+                        <p style="font-weight: 600; color: var(--dark-gray);">Source Code</p>
+                        <p style="font-size: 0.875rem; color: var(--gray-600);">.java file</p>
+                    </div>
+                    
+                    <div style="font-size: 2rem; color: var(--primary-blue);">→</div>
+                    
+                    <div style="text-align: center; flex: 1; min-width: 120px;">
+                        <div style="font-size: 2rem; margin-bottom: 0.5rem;">🔨</div>
+                        <p style="font-weight: 600; color: var(--dark-gray);">Compiler</p>
+                        <p style="font-size: 0.875rem; color: var(--gray-600);">javac</p>
+                    </div>
+                    
+                    <div style="font-size: 2rem; color: var(--primary-blue);">→</div>
+                    
+                    <div style="text-align: center; flex: 1; min-width: 120px;">
+                        <div style="font-size: 2rem; margin-bottom: 0.5rem;">🎲</div>
+                        <p style="font-weight: 600; color: var(--dark-gray);">Bytecode</p>
+                        <p style="font-size: 0.875rem; color: var(--gray-600);">.class file</p>
+                    </div>
+                    
+                    <div style="font-size: 2rem; color: var(--primary-blue);">→</div>
+                    
+                    <div style="text-align: center; flex: 1; min-width: 120px;">
+                        <div style="font-size: 2rem; margin-bottom: 0.5rem;">⚙️</div>
+                        <p style="font-weight: 600; color: var(--dark-gray);">JVM</p>
+                        <p style="font-size: 0.875rem; color: var(--gray-600);">Execution</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Step-by-Step Execution</h3>
+            <div class="grid-2">
+                <div class="feature-item">
+                    <div class="feature-icon">1️⃣</div>
+                    <div class="feature-content">
+                        <h5>Write Java Code</h5>
+                        <p>Create a .java file with your Java source code. This is platform-independent text.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">2️⃣</div>
+                    <div class="feature-content">
+                        <h5>Compilation</h5>
+                        <p>Use javac compiler to compile .java to .class (bytecode). This is also platform-independent.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">3️⃣</div>
+                    <div class="feature-content">
+                        <h5>Class Loading</h5>
+                        <p>JVM's class loader loads .class files into memory. The bytecode verifier ensures code safety.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">4️⃣</div>
+                    <div class="feature-content">
+                        <h5>Interpretation & JIT</h5>
+                        <p>JVM interprets bytecode or uses JIT compilation to convert to native machine code for performance.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">5️⃣</div>
+                    <div class="feature-content">
+                        <h5>Execution</h5>
+                        <p>Native code executes on the hardware. JVM manages memory, security, and garbage collection.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">6️⃣</div>
+                    <div class="feature-content">
+                        <h5>Platform Independence</h5>
+                        <p>Same bytecode runs on any platform with a JVM. This is "Write Once, Run Anywhere" in action.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Memory Architecture -->
+        <div class="card mb-xl">
+            <h2>JVM Memory Architecture</h2>
+            <p>
+                The JVM manages memory in a structured way to execute Java programs safely and efficiently.
+            </p>
+
+            <div style="margin-top: 2rem;">
+                <h4 style="color: var(--primary-blue); margin-bottom: 1rem;">Memory Segments:</h4>
+                <div class="grid-2">
+                    <div style="padding: 1.5rem; background: var(--gray-100); border-radius: 0.5rem; border-left: 4px solid var(--primary-blue);">
+                        <h5 style="color: var(--primary-blue); margin-bottom: 0.5rem;">Heap</h5>
+                        <p style="font-size: 0.875rem;">Runtime data area where objects are allocated. Shared among all threads. Garbage collection happens here.</p>
+                    </div>
+
+                    <div style="padding: 1.5rem; background: var(--gray-100); border-radius: 0.5rem; border-left: 4px solid var(--primary-purple);">
+                        <h5 style="color: var(--primary-purple); margin-bottom: 0.5rem;">Stack</h5>
+                        <p style="font-size: 0.875rem;">Each thread has its own stack. Stores primitive values and object references. Memory is freed automatically.</p>
+                    </div>
+
+                    <div style="padding: 1.5rem; background: var(--gray-100); border-radius: 0.5rem; border-left: 4px solid var(--accent-cyan);">
+                        <h5 style="color: var(--accent-cyan); margin-bottom: 0.5rem;">Method Area</h5>
+                        <p style="font-size: 0.875rem;">Stores class structures, constant runtime pool, field data, code for methods, and runtime constant pool.</p>
+                    </div>
+
+                    <div style="padding: 1.5rem; background: var(--gray-100); border-radius: 0.5rem; border-left: 4px solid var(--accent-emerald);">
+                        <h5 style="color: var(--accent-emerald); margin-bottom: 0.5rem;">Program Counter</h5>
+                        <p style="font-size: 0.875rem;">Register that contains address of currently executing JVM instruction. Null if native method is executed.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- JIT Compilation -->
+        <div class="card mb-xl" style="background: var(--gradient-subtle);">
+            <h2 style="color: var(--primary-blue);">Just-In-Time (JIT) Compilation</h2>
+            <p>
+                While Java bytecode is interpreted by the JVM, the Just-In-Time (JIT) compiler improves performance by converting 
+                frequently executed bytecode into native machine code at runtime.
+            </p>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">How JIT Works:</h4>
+            <ol style="margin-left: 1.5rem; font-size: 0.95rem;">
+                <li><strong>Interpretation:</strong> Initially, the JVM interprets bytecode line by line</li>
+                <li><strong>Monitoring:</strong> The JVM monitors which methods are executed frequently</li>
+                <li><strong>Compilation:</strong> When a method reaches a threshold, JIT compiles it to native code</li>
+                <li><strong>Caching:</strong> The native code is cached for future use</li>
+                <li><strong>Performance:</strong> Subsequent calls execute the native code directly, improving performance</li>
+            </ol>
+
+            <p style="margin-top: 1.5rem;">
+                This hybrid approach gives Java the best of both worlds: platform independence from bytecode 
+                and performance close to compiled languages like C++.
+            </p>
+        </div>
+
+        <!-- CTA -->
+        <div style="text-align: center; padding: 2rem; background: var(--gradient-primary); color: white; border-radius: 1rem;">
+            <h3 style="color: white; margin-bottom: 1rem;">Understand Java's Fundamentals</h3>
+            <p style="color: rgba(255, 255, 255, 0.9); margin-bottom: 1.5rem;">
+                Learn about variables, data types, and core Java concepts.
+            </p>
+            <a href="/fundamentals" class="btn btn-secondary btn-lg">Learn Fundamentals</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

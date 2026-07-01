@@ -1,0 +1,367 @@
+{% extends 'base.html' %}
+
+{% block title %}Advanced Java - JavaSphere{% endblock %}
+
+{% block content %}
+<!-- Hero -->
+<section class="hero" style="padding: 4rem 0 2rem;">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Advanced Java</h1>
+            <p class="hero-subtitle">
+                Master multithreading, concurrency, exception handling, and advanced programming techniques
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Main Content -->
+<section class="section">
+    <div class="container container-narrow">
+        <!-- Overview -->
+        <div class="card mb-xl">
+            <h2>Taking Your Java Skills to the Next Level</h2>
+            <p>
+                Advanced Java concepts enable you to build robust, scalable, and efficient applications. 
+                These topics are crucial for professional Java development and enterprise applications.
+            </p>
+        </div>
+
+        <!-- Multithreading -->
+        <div class="card mb-xl">
+            <h2>Multithreading: Concurrent Execution</h2>
+            <p>
+                Multithreading allows multiple threads to run concurrently within a single program, improving responsiveness and performance.
+            </p>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Creating Threads</h4>
+            <div class="code-block">
+                <code>
+// Method 1: Extend Thread class
+public class MyThread extends Thread {
+    public void run() {
+        System.out.println("Thread is running");
+    }
+}
+
+MyThread thread = new MyThread();
+thread.start();  // Starts the thread
+
+// Method 2: Implement Runnable
+public class MyRunnable implements Runnable {
+    public void run() {
+        System.out.println("Runnable is running");
+    }
+}
+
+Thread thread = new Thread(new MyRunnable());
+thread.start();
+                </code>
+            </div>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Thread Synchronization</h4>
+            <p>
+                Synchronization prevents multiple threads from accessing shared resources simultaneously, avoiding data corruption.
+            </p>
+            <div class="code-block">
+                <code>
+public class Counter {
+    private int count = 0;
+    
+    public synchronized void increment() {
+        count++;
+    }
+    
+    public synchronized int getCount() {
+        return count;
+    }
+}
+                </code>
+            </div>
+        </div>
+
+        <!-- Exception Handling -->
+        <div class="card mb-xl">
+            <h2>Exception Handling: Error Management</h2>
+            <p>
+                Exception handling allows your program to gracefully handle errors and continue execution.
+            </p>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Try-Catch-Finally</h4>
+            <div class="code-block">
+                <code>
+try {
+    // Code that might throw exception
+    int[] arr = {1, 2, 3};
+    System.out.println(arr[10]);  // IndexOutOfBoundsException
+} catch (ArrayIndexOutOfBoundsException e) {
+    System.out.println("Index out of bounds: " + e.getMessage());
+} catch (Exception e) {
+    System.out.println("General exception: " + e.getMessage());
+} finally {
+    System.out.println("This always executes");
+}
+                </code>
+            </div>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Custom Exceptions</h4>
+            <div class="code-block">
+                <code>
+public class AgeException extends Exception {
+    public AgeException(String message) {
+        super(message);
+    }
+}
+
+public void validateAge(int age) throws AgeException {
+    if (age < 0) {
+        throw new AgeException("Age cannot be negative");
+    }
+}
+                </code>
+            </div>
+        </div>
+
+        <!-- Collections Framework -->
+        <div class="card mb-xl">
+            <h2>Collections Framework: Data Structures</h2>
+            <p>
+                Collections provide built-in data structures like List, Set, Map for efficient data storage and retrieval.
+            </p>
+
+            <div class="grid-2" style="margin-top: 2rem;">
+                <div style="padding: 1rem; background: var(--gray-100); border-radius: 0.5rem;">
+                    <h5 style="color: var(--primary-blue); margin-bottom: 0.5rem;">List</h5>
+                    <p style="font-size: 0.875rem;">Ordered, allows duplicates. ArrayList, LinkedList</p>
+                </div>
+
+                <div style="padding: 1rem; background: var(--gray-100); border-radius: 0.5rem;">
+                    <h5 style="color: var(--primary-blue); margin-bottom: 0.5rem;">Set</h5>
+                    <p style="font-size: 0.875rem;">Unordered, no duplicates. HashSet, TreeSet</p>
+                </div>
+
+                <div style="padding: 1rem; background: var(--gray-100); border-radius: 0.5rem;">
+                    <h5 style="color: var(--primary-blue); margin-bottom: 0.5rem;">Map</h5>
+                    <p style="font-size: 0.875rem;">Key-value pairs. HashMap, TreeMap</p>
+                </div>
+
+                <div style="padding: 1rem; background: var(--gray-100); border-radius: 0.5rem;">
+                    <h5 style="color: var(--primary-blue); margin-bottom: 0.5rem;">Queue</h5>
+                    <p style="font-size: 0.875rem;">FIFO/LIFO. LinkedList, PriorityQueue</p>
+                </div>
+            </div>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Collections Example</h4>
+            <div class="code-block">
+                <code>
+// List
+List<String> list = new ArrayList<>();
+list.add("Apple");
+list.add("Banana");
+list.add("Orange");
+
+// Set
+Set<Integer> set = new HashSet<>();
+set.add(1);
+set.add(2);
+set.add(1);  // Duplicate, won't be added
+
+// Map
+Map<String, Integer> map = new HashMap<>();
+map.put("Java", 8);
+map.put("Python", 9);
+System.out.println(map.get("Java"));  // 8
+                </code>
+            </div>
+        </div>
+
+        <!-- Generics -->
+        <div class="card mb-xl">
+            <h2>Generics: Type Safety</h2>
+            <p>
+                Generics allow you to define classes, interfaces, and methods with type parameters, providing compile-time type safety.
+            </p>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Generic Classes</h4>
+            <div class="code-block">
+                <code>
+public class Box<T> {
+    private T item;
+    
+    public void put(T item) {
+        this.item = item;
+    }
+    
+    public T get() {
+        return item;
+    }
+}
+
+Box<String> stringBox = new Box<>();
+stringBox.put("Hello");
+String str = stringBox.get();
+
+Box<Integer> intBox = new Box<>();
+intBox.put(42);
+Integer num = intBox.get();
+                </code>
+            </div>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Generic Methods</h4>
+            <div class="code-block">
+                <code>
+public <T> void print(T value) {
+    System.out.println(value);
+}
+
+print("Hello");      // String
+print(42);           // Integer
+print(3.14);         // Double
+                </code>
+            </div>
+        </div>
+
+        <!-- File I/O -->
+        <div class="card mb-xl">
+            <h2>File I/O: Reading and Writing Files</h2>
+            <p>
+                Java provides robust mechanisms for reading from and writing to files.
+            </p>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Reading Files</h4>
+            <div class="code-block">
+                <code>
+// Using Scanner
+import java.io.*;
+import java.util.Scanner;
+
+File file = new File("data.txt");
+Scanner scanner = new Scanner(file);
+
+while (scanner.hasNextLine()) {
+    String line = scanner.nextLine();
+    System.out.println(line);
+}
+scanner.close();
+
+// Using BufferedReader
+BufferedReader reader = new BufferedReader(new FileReader("data.txt"));
+String line;
+while ((line = reader.readLine()) != null) {
+    System.out.println(line);
+}
+reader.close();
+                </code>
+            </div>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Writing Files</h4>
+            <div class="code-block">
+                <code>
+// Using FileWriter
+FileWriter writer = new FileWriter("output.txt");
+writer.write("Hello, World!");
+writer.close();
+
+// Using BufferedWriter
+BufferedWriter writer = new BufferedWriter(new FileWriter("output.txt"));
+writer.write("Line 1");
+writer.newLine();
+writer.write("Line 2");
+writer.close();
+                </code>
+            </div>
+        </div>
+
+        <!-- Lambdas and Streams -->
+        <div class="card mb-xl">
+            <h2>Lambdas & Streams (Java 8+)</h2>
+            <p>
+                Lambda expressions and Stream API provide functional programming capabilities to Java.
+            </p>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Lambda Expressions</h4>
+            <div class="code-block">
+                <code>
+// Traditional approach
+Runnable r = new Runnable() {
+    public void run() {
+        System.out.println("Hello");
+    }
+};
+
+// Lambda approach
+Runnable r = () -> System.out.println("Hello");
+
+// With parameters
+Function<Integer, Integer> square = x -> x * x;
+System.out.println(square.apply(5));  // 25
+                </code>
+            </div>
+
+            <h4 style="color: var(--primary-blue); margin-top: 1.5rem; margin-bottom: 1rem;">Stream API</h4>
+            <div class="code-block">
+                <code>
+List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5);
+
+// Filter and map
+numbers.stream()
+    .filter(n -> n > 2)
+    .map(n -> n * 2)
+    .forEach(System.out::println);  // 6, 8, 10
+
+// Collect results
+List<Integer> squared = numbers.stream()
+    .map(n -> n * n)
+    .collect(Collectors.toList());
+                </code>
+            </div>
+        </div>
+
+        <!-- Key Topics -->
+        <div class="card mb-xl" style="background: var(--gradient-subtle);">
+            <h2 style="color: var(--primary-blue);">More Advanced Topics</h2>
+            
+            <div class="grid-2" style="margin-top: 2rem;">
+                <div>
+                    <h5 style="color: var(--primary-blue);">Reflection API</h5>
+                    <p>Inspect and manipulate classes, methods, and fields at runtime.</p>
+                </div>
+
+                <div>
+                    <h5 style="color: var(--primary-blue);">Annotations</h5>
+                    <p>Provide metadata about code without directly affecting code execution.</p>
+                </div>
+
+                <div>
+                    <h5 style="color: var(--primary-blue);">Serialization</h5>
+                    <p>Convert objects to byte stream for storage or transmission.</p>
+                </div>
+
+                <div>
+                    <h5 style="color: var(--primary-blue);">JDBC</h5>
+                    <p>Connect to and interact with relational databases.</p>
+                </div>
+
+                <div>
+                    <h5 style="color: var(--primary-blue);">Networking</h5>
+                    <p>Create socket-based network applications and communications.</p>
+                </div>
+
+                <div>
+                    <h5 style="color: var(--primary-blue);">Regular Expressions</h5>
+                    <p>Pattern matching and text processing using regex.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA -->
+        <div style="text-align: center; padding: 2rem; background: var(--gradient-primary); color: white; border-radius: 1rem;">
+            <h3 style="color: white; margin-bottom: 1rem;">Ready to Learn Java Frameworks?</h3>
+            <p style="color: rgba(255, 255, 255, 0.9); margin-bottom: 1.5rem;">
+                Master Spring, Spring Boot, and modern Java development frameworks.
+            </p>
+            <a href="/frameworks" class="btn btn-secondary btn-lg">Explore Frameworks</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

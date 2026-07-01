@@ -1,0 +1,26 @@
+<nav class="navbar">
+    <div class="navbar-container">
+        <!-- Brand -->
+        <a href="/" class="navbar-brand">
+            <div class="navbar-brand-icon">J</div>
+            <span>JavaSphere</span>
+        </a>
+        
+        <!-- Navigation Menu -->
+        <ul class="navbar-menu">
+            <li><a href="/" class="navbar-link {% if request.path == '/' %}active{% endif %}">Home</a></li>
+            <li><a href="/what-is-java" class="navbar-link {% if request.path == '/what-is-java' %}active{% endif %}">What is Java</a></li>
+            <li><a href="/history" class="navbar-link {% if request.path == '/history' %}active{% endif %}">History</a></li>
+            <li><a href="/architecture" class="navbar-link {% if request.path == '/architecture' %}active{% endif %}">Architecture</a></li>
+            <li><a href="/fundamentals" class="navbar-link {% if request.path == '/fundamentals' %}active{% endif %}">Fundamentals</a></li>
+            <li><a href="/oop_concepts" class="navbar-link {% if request.path == '/oop_concepts' %}active{% endif %}">OOP</a></li>
+            <li><a href="/roadmap" class="navbar-link {% if request.path == '/roadmap' %}active{% endif %}">Roadmap</a></li>
+            <li><a href="/resources" class="navbar-link {% if request.path == '/resources' %}active{% endif %}">Resources</a></li>
+        </ul>
+        
+        <!-- CTA Button -->
+        <div class="navbar-cta">
+            <a href="/contact" class="btn btn-primary btn-sm">Get Started</a>
+        </div>
+    </div>
+</nav>

@@ -1,0 +1,198 @@
+{% extends 'base.html' %}
+
+{% block title %}Home - JavaSphere{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="hero-bg"></div>
+    
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Master Java Programming</h1>
+            <p class="hero-subtitle">
+                Learn Java from beginner to advanced level with our comprehensive encyclopedia. 
+                Explore history, architecture, frameworks, and build real-world applications.
+            </p>
+            
+            <div class="hero-cta">
+                <a href="/what-is-java" class="btn btn-primary btn-lg">Explore Now</a>
+                <a href="/roadmap" class="btn btn-outline btn-lg">View Roadmap</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Why Learn Java with <span class="section-accent">JavaSphere</span></h2>
+            <p>A complete resource for mastering Java programming at any level</p>
+        </div>
+        
+        <div class="feature-list">
+            <div class="feature-item">
+                <div class="feature-icon">📚</div>
+                <div class="feature-content">
+                    <h4>Comprehensive Content</h4>
+                    <p>From basics to advanced topics, covering everything you need to become a Java expert.</p>
+                </div>
+            </div>
+            
+            <div class="feature-item">
+                <div class="feature-icon">🗺️</div>
+                <div class="feature-content">
+                    <h4>Structured Roadmap</h4>
+                    <p>Follow a clear learning path from beginner to advanced levels with milestone markers.</p>
+                </div>
+            </div>
+            
+            <div class="feature-item">
+                <div class="feature-icon">🏗️</div>
+                <div class="feature-content">
+                    <h4>Architecture Focus</h4>
+                    <p>Deep dive into JVM architecture, compilation process, and platform independence.</p>
+                </div>
+            </div>
+            
+            <div class="feature-item">
+                <div class="feature-icon">🚀</div>
+                <div class="feature-content">
+                    <h4>Real Applications</h4>
+                    <p>Explore how Java powers banking, healthcare, IoT, and enterprise systems worldwide.</p>
+                </div>
+            </div>
+            
+            <div class="feature-item">
+                <div class="feature-icon">💼</div>
+                <div class="feature-content">
+                    <h4>Career Ready</h4>
+                    <p>Prepare for interviews with curated questions and resources for job placement.</p>
+                </div>
+            </div>
+            
+            <div class="feature-item">
+                <div class="feature-icon">⚙️</div>
+                <div class="feature-content">
+                    <h4>Modern Frameworks</h4>
+                    <p>Learn Spring, Spring Boot, REST APIs, Microservices, and Docker containerization.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Quick Links Section -->
+<section class="section" style="background: linear-gradient(135deg, #F9FAFB 0%, #DBEAFE 100%); padding: 4rem 0;">
+    <div class="container">
+        <div class="section-header">
+            <h2>Explore Key Topics</h2>
+            <p>Jump to any section to start learning</p>
+        </div>
+        
+        <div class="grid-3">
+            <a href="/what-is-java" class="card" style="text-decoration: none; text-align: center;">
+                <div class="card-icon" style="margin: 0 auto 1.5rem;">📖</div>
+                <h3 style="color: var(--dark-gray);">What is Java</h3>
+                <p>Understand the fundamentals and features of Java programming language</p>
+            </a>
+            
+            <a href="/history" class="card" style="text-decoration: none; text-align: center;">
+                <div class="card-icon" style="margin: 0 auto 1.5rem;">📜</div>
+                <h3 style="color: var(--dark-gray);">History of Java</h3>
+                <p>Learn about James Gosling and the evolution of Java over decades</p>
+            </a>
+            
+            <a href="/architecture" class="card" style="text-decoration: none; text-align: center;">
+                <div class="card-icon" style="margin: 0 auto 1.5rem;">🏗️</div>
+                <h3 style="color: var(--dark-gray);">Java Architecture</h3>
+                <p>Explore JVM, JRE, JDK and the complete compilation process</p>
+            </a>
+            
+            <a href="/fundamentals" class="card" style="text-decoration: none; text-align: center;">
+                <div class="card-icon" style="margin: 0 auto 1.5rem;">🔧</div>
+                <h3 style="color: var(--dark-gray);">Fundamentals</h3>
+                <p>Master variables, data types, loops, arrays, and methods</p>
+            </a>
+            
+            <a href="/oop_concepts" class="card" style="text-decoration: none; text-align: center;">
+                <div class="card-icon" style="margin: 0 auto 1.5rem;">🎯</div>
+                <h3 style="color: var(--dark-gray);">OOP Concepts</h3>
+                <p>Learn object-oriented programming principles and design patterns</p>
+            </a>
+            
+            <a href="/advanced-java" class="card" style="text-decoration: none; text-align: center;">
+                <div class="card-icon" style="margin: 0 auto 1.5rem;">⚡</div>
+                <h3 style="color: var(--dark-gray);">Advanced Topics</h3>
+                <p>Dive into multithreading, concurrency, and security concepts</p>
+            </a>
+            
+            <a href="/applications" class="card" style="text-decoration: none; text-align: center;">
+                <div class="card-icon" style="margin: 0 auto 1.5rem;">🌍</div>
+                <h3 style="color: var(--dark-gray);">Applications</h3>
+                <p>See how Java is used in banking, healthcare, and enterprise systems</p>
+            </a>
+            
+            <a href="/frameworks" class="card" style="text-decoration: none; text-align: center;">
+                <div class="card-icon" style="margin: 0 auto 1.5rem;">🚀</div>
+                <h3 style="color: var(--dark-gray);">Frameworks</h3>
+                <p>Explore Spring, Spring Boot, and modern Java development tools</p>
+            </a>
+            
+            <a href="/interview" class="card" style="text-decoration: none; text-align: center;">
+                <div class="card-icon" style="margin: 0 auto 1.5rem;">💼</div>
+                <h3 style="color: var(--dark-gray);">Interview Prep</h3>
+                <p>Prepare with curated questions and expert answers</p>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="section">
+    <div class="container">
+        <div class="grid-4">
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2.5rem; font-weight: 800; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">14+</div>
+                <h4 style="margin-top: 0.5rem;">Comprehensive Topics</h4>
+                <p style="font-size: 0.875rem; margin: 0;">Deep coverage of Java concepts</p>
+            </div>
+            
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2.5rem; font-weight: 800; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">100+</div>
+                <h4 style="margin-top: 0.5rem;">Topics Covered</h4>
+                <p style="font-size: 0.875rem; margin: 0;">From basics to microservices</p>
+            </div>
+            
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2.5rem; font-weight: 800; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">30+</div>
+                <h4 style="margin-top: 0.5rem;">Real Examples</h4>
+                <p style="font-size: 0.875rem; margin: 0;">Practical code samples</p>
+            </div>
+            
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2.5rem; font-weight: 800; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">∞</div>
+                <h4 style="margin-top: 0.5rem;">Free Learning</h4>
+                <p style="font-size: 0.875rem; margin: 0;">Always accessible, always updated</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section" style="background: var(--gradient-primary); color: white; text-align: center;">
+    <div class="container">
+        <h2 style="color: white; margin-bottom: 1rem;">Ready to Master Java?</h2>
+        <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.125rem; margin-bottom: 2rem;">
+            Start your journey with JavaSphere today and become a Java expert.
+        </p>
+        <div class="flex-center gap-md" style="flex-wrap: wrap;">
+            <a href="/what-is-java" class="btn btn-secondary btn-lg">Get Started</a>
+            <a href="/contact" class="btn btn-outline btn-lg" style="color: white; border-color: white;">Contact Us</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
